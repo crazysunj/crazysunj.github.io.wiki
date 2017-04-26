@@ -9,3 +9,5 @@
 [模板方法模式](https://github.com/crazysunj/crazysunj.github.io/wiki/%E6%A8%A1%E6%9D%BF%E6%96%B9%E6%B3%95%E6%A8%A1%E5%BC%8F)
 
 [史上最炫酷控件](https://github.com/crazysunj/crazysunj.github.io/wiki/%E5%8F%B2%E4%B8%8A%E6%9C%80%E7%82%AB%E9%85%B7%E6%8E%A7%E4%BB%B6)
+
+[装饰者模式](https://github.com/crazysunj/crazysunj.github.io/wiki/%E8%A3%85%E9%A5%B0%E8%80%85%E6%A8%A1%E5%BC%8F)
