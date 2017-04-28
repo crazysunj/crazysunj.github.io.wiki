@@ -17,3 +17,5 @@
 [Android代码规范](https://github.com/crazysunj/crazysunj.github.io/wiki/Android%E4%BB%A3%E7%A0%81%E8%A7%84%E8%8C%83)
 
 [类和接口(上)](https://github.com/crazysunj/crazysunj.github.io/wiki/%E7%B1%BB%E5%92%8C%E6%8E%A5%E5%8F%A3(%E4%B8%8A))
+
+[IOC思想](https://github.com/crazysunj/crazysunj.github.io/wiki/IOC%E6%80%9D%E6%83%B3)
