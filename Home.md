@@ -27,3 +27,5 @@
 [代理模式](https://github.com/crazysunj/crazysunj.github.io/wiki/%E4%BB%A3%E7%90%86%E6%A8%A1%E5%BC%8F)
 
 [适配器模式](https://github.com/crazysunj/crazysunj.github.io/wiki/%E9%80%82%E9%85%8D%E5%99%A8%E6%A8%A1%E5%BC%8F)
+
+[单例模式](https://github.com/crazysunj/crazysunj.github.io/wiki/%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F)
