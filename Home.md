@@ -19,3 +19,5 @@
 [类和接口(上)](https://github.com/crazysunj/crazysunj.github.io/wiki/%E7%B1%BB%E5%92%8C%E6%8E%A5%E5%8F%A3(%E4%B8%8A))
 
 [IOC思想](https://github.com/crazysunj/crazysunj.github.io/wiki/IOC%E6%80%9D%E6%83%B3)
+
+[对于所有对象都通用的方法](https://github.com/crazysunj/crazysunj.github.io/wiki/%E5%AF%B9%E4%BA%8E%E6%89%80%E6%9C%89%E5%AF%B9%E8%B1%A1%E9%83%BD%E9%80%9A%E7%94%A8%E7%9A%84%E6%96%B9%E6%B3%95)
