@@ -25,3 +25,5 @@
 [创建和销毁对象](https://github.com/crazysunj/crazysunj.github.io/wiki/%E5%88%9B%E5%BB%BA%E5%92%8C%E9%94%80%E6%AF%81%E5%AF%B9%E8%B1%A1)
 
 [代理模式](https://github.com/crazysunj/crazysunj.github.io/wiki/%E4%BB%A3%E7%90%86%E6%A8%A1%E5%BC%8F)
+
+[适配器模式](https://github.com/crazysunj/crazysunj.github.io/wiki/%E9%80%82%E9%85%8D%E5%99%A8%E6%A8%A1%E5%BC%8F)
