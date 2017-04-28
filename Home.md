@@ -23,3 +23,5 @@
 [对于所有对象都通用的方法](https://github.com/crazysunj/crazysunj.github.io/wiki/%E5%AF%B9%E4%BA%8E%E6%89%80%E6%9C%89%E5%AF%B9%E8%B1%A1%E9%83%BD%E9%80%9A%E7%94%A8%E7%9A%84%E6%96%B9%E6%B3%95)
 
 [创建和销毁对象](https://github.com/crazysunj/crazysunj.github.io/wiki/%E5%88%9B%E5%BB%BA%E5%92%8C%E9%94%80%E6%AF%81%E5%AF%B9%E8%B1%A1)
+
+[代理模式](https://github.com/crazysunj/crazysunj.github.io/wiki/%E4%BB%A3%E7%90%86%E6%A8%A1%E5%BC%8F)
